@@ -1,2 +1,0 @@
-# projects
-bank projects
